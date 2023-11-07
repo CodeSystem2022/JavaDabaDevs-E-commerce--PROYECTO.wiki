@@ -37,5 +37,4 @@ Si hay un error al intentar obtener o procesar los detalles del producto, se mue
 
 - **`asyncDetails();`**: Ejecuta la función `asyncDetails` para obtener y mostrar los detalles del producto cuando se carga el archivo.
 
-Esta explicación proporciona una visión general del código. Si tienes alguna pregunta específica sobre una parte en particular, no dudes en preguntar.
 
