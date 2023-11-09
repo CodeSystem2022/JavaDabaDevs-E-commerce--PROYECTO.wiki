@@ -1,8 +1,5 @@
-# Equipo The JavaDabaDev's!
-![](https://i.ibb.co/sKtD6Jw/crop-jdevs.png)
 
-Nuestro proyecto e-commerce:
-# **DabaStore**
+![Daba Store Logo](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/6aa31387-d795-4e1e-a3c4-456404eae1b5/dgfevfr-7717ac6d-6a60-45f7-9427-50488d6070cb.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzZhYTMxMzg3LWQ3OTUtNGUxZS1hM2M0LTQ1NjQwNGVhZTFiNVwvZGdmZXZmci03NzE3YWM2ZC02YTYwLTQ1ZjctOTQyNy01MDQ4OGQ2MDcwY2IucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.cgCJkM0oxm2tpMXoxduB7PE71RMrXEVtrE_D6cifRfo)
 
 # :iphone: **Dabastore**: Tu Destino para la Compra de Celulares
 
@@ -36,4 +33,6 @@ Nuestras ofertas especiales son la cereza del pastel. Asegúrate de estar al tan
 Nuestra brújula siempre apunta hacia la excelencia y la asequibilidad. En **Dabastore**, nuestra misión es clara: equiparte con la mejor tecnología a precios que no pueden ser superados. Valoramos la lealtad, la satisfacción del cliente y la transparencia en todas nuestras interacciones.
 
 **:sparkles: ¿Listo para el siguiente nivel en dispositivos móviles? Visita Dabastore hoy y únete a la legión de entusiastas de la tecnología que confían en nosotros.** :tada:
-
+<p align="right">
+Equipo The JavaDabaDev's!<img src="https://i.ibb.co/sKtD6Jw/crop-jdevs.png" width="150" height="150" alt="Daba Store Logo">
+</p>
