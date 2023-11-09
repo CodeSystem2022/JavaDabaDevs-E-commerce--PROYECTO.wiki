@@ -14,12 +14,6 @@ Convierte la incertidumbre en confianza. Cada dispositivo en nuestra colección 
 ### :shopping_cart: **Proceso de Compra Sencillo**
 Navega. Elige. Compra. Así de sencillo es nuestro proceso. Con unos pocos clics, podrás pasar de la selección al pago y finalmente a la confirmación de tu pedido.
 
-### :headphones: **Atención al Cliente**
-¿Tienes preguntas? Nuestro equipo de atención al cliente está aquí para ofrecerte respuestas rápidas y soluciones efectivas. Nos dedicamos a asegurar que tu experiencia sea tan satisfactoria como nuestros productos.
-
-### :rocket: **Envío Rápido y Seguro**
-Velocidad y seguridad son los pilares de nuestra promesa de entrega. Nos asociamos con los mejores para garantizar que tus productos lleguen con la rapidez del rayo y en perfecto estado.
-
 ### :shield: **Garantía de Calidad**
 Calidad sin compromisos. Cada artículo de nuestro inventario está garantizado para ofrecerte tranquilidad y satisfacción en cada compra.
 
